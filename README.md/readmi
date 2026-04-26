@@ -1,0 +1,205 @@
+# 🤖 AI Talent Scout & Engagement Agent
+
+## 🚀 Overview
+AI Talent Scout is an AI-powered recruitment system that automates candidate discovery, matching, engagement, and ranking based on a Job Description (JD). It provides Match Score, Interest Score, explainability, and final ranked results.
+
+---
+
+## 🎯 Problem Statement
+Recruiters spend time:
+- Screening resumes manually
+- Matching skills with job descriptions
+- Assessing candidate interest
+
+This system solves it by building an AI agent that:
+- Parses Job Descriptions
+- Matches candidates with skills
+- Simulates candidate engagement
+- Produces ranked shortlist with explainability
+
+---
+
+## 💡 Features
+- JD Parsing (Skill Extraction)
+- Candidate Matching Engine
+- Dynamic Candidate Input (Skills / Resume Text)
+- Explainable AI (Matched & Missing Skills)
+- Conversational Engagement Simulation
+- Interest Score Calculation
+- Final Ranking System
+- Streamlit UI
+
+---
+
+## 🧠 How It Works
+1. User enters Job Description
+2. System extracts required skills
+3. Candidate data is provided (manual or resume text)
+4. Skills are matched with JD
+5. Conversation is simulated
+6. Interest score is calculated
+7. Final ranking is generated
+
+---
+
+## 📊 Scoring Logic
+
+Match Score:
+Match Score = (Matched Skills / Total JD Skills) * 100
+
+Interest Score:
+Based on simulated conversation signals like:
+- Positive response
+- Availability
+- Salary discussion
+
+Final Score:
+Final Score = (0.7 × Match Score) + (0.3 × Interest Score)
+
+---
+
+## 🏗️ Architecture
+User Input (JD + Candidate Data)
+        ↓
+JD Parser (Skill Extraction)
+        ↓
+Candidate Input Module
+        ↓
+Matching Engine
+        ↓
+Conversation Simulation
+        ↓
+Scoring Engine
+        ↓
+Ranked Output
+        ↓
+Streamlit UI
+
+---
+
+## ⚙️ Tech Stack
+- Python
+- FastAPI
+- Streamlit
+- JSON (Data Storage)
+- Rule-based AI (extendable to LLMs)
+
+---
+
+## 📁 Project Structure
+ai-talent-scout/
+│
+├── app/
+│   ├── main.py
+│   ├── routes.py
+│   ├── services/
+│   │   ├── jd_parser.py
+│   │   ├── scoring.py
+│   ├── data/
+│       ├── candidates.json
+│
+├── frontend/
+│   ├── app.py
+│
+├── requirements.txt
+└── README.md
+
+---
+
+## ▶️ How to Run
+
+### 1. Clone repo
+git clone <your-repo-url>
+cd ai-talent-scout
+
+### 2. Install dependencies
+pip install -r requirements.txt
+
+### 3. Run backend
+python -m uvicorn app.main:app --reload
+
+Backend runs at:
+http://127.0.0.1:8000
+
+### 4. Run frontend
+cd frontend
+python -m streamlit run app.py
+
+Frontend runs at:
+http://localhost:8501
+
+---
+
+## 🧪 Sample Input
+
+Job Description:
+We are looking for a Python Developer with Django, SQL, and Machine Learning skills.
+
+Candidate Skills:
+Python, SQL, Machine Learning
+
+---
+
+## 📊 Sample Output
+Match Score: 75%
+Interest Score: 70%
+Final Score: 73.5%
+
+Explanation:
+- Matched Skills: Python, SQL, Machine Learning
+- Missing Skills: Django
+
+---
+
+## 💬 Conversation Simulation
+AI: Are you open to opportunities?
+Candidate: Yes
+
+AI: Expected salary?
+Candidate: 5 LPA
+
+AI: When can you join?
+Candidate: Immediately
+
+---
+
+## 🔥 Highlights
+- Real-world recruiter simulation
+- Explainable AI decisions
+- Dual scoring system (Skill + Interest)
+- Dynamic candidate evaluation
+- Clean UI for demo
+
+---
+
+## 🚀 Future Improvements
+- OpenAI / LLM integration
+- Resume PDF parsing
+- LinkedIn API integration
+- Semantic matching (embeddings)
+- Cloud deployment
+
+---
+
+
+---
+
+## 👩‍💻 Author
+Tejashwini Pujari
+Python Developer | ML Enthusiast | Final Year Student
+
+---
+
+## 📬 Contact
+Email: pujaritejashwini1@gmail.com  
+LinkedIn: linkedin.com/in/tejashwini-p-1a217322
+
+---
+
+## ⭐ Conclusion
+This project demonstrates how AI can automate recruitment by:
+- Reducing manual screening
+- Improving candidate matching
+- Providing explainable AI decisions
+
+Built for Catalyst Hackathon — Deccan AI Experts 🚀

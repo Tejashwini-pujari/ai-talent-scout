@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Sneha",
+    "skills": "Python, SQL, Machine Learning"
+  },
+  {
+    "name": "Rahul",
+    "skills": "Python, Django, SQL"
+  },
+  {
+    "name": "Anjali",
+    "skills": "HTML, CSS, JavaScript"
+  }
+]
